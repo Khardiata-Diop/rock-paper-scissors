@@ -5,8 +5,6 @@ function getComputerChoice() {
   return choice;
 }
 
-function playRound(playerSelection, computerSelection) {}
-
 function checkWinner(playerSelection, computerSelection) {
   if (playerSelection == computerSelection) {
     return "Tie";
@@ -18,6 +16,17 @@ function checkWinner(playerSelection, computerSelection) {
     return "Player";
   } else {
     return "Computer";
+  }
+}
+
+function playRound(playerSelection, computerSelection) {
+  const result = checkWinner(playerSelection, computerSelection);
+  if (result == "Tie") {
+    return "It's a Tie !";
+  } else if (result == "Player") {
+    return `You Win ! ${playerSelection} beats ${computerSelection}`;
+  } else {
+    return `You lose ! ${computerSelection} beats ${playerSelection} `;
   }
 }
 
