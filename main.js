@@ -7,4 +7,6 @@ function getComputerChoice() {
 
 function playRound(playerSelection, computerSelection) {}
 
+function checkWinner(playerSelection, computerSelection) {}
+
 getComputerChoice();
