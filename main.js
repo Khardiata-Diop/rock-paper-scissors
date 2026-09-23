@@ -7,6 +7,18 @@ function getComputerChoice() {
 
 function playRound(playerSelection, computerSelection) {}
 
-function checkWinner(playerSelection, computerSelection) {}
+function checkWinner(playerSelection, computerSelection) {
+  if (playerSelection == computerSelection) {
+    return "Tie";
+  } else if (
+    (playerSelection == "rock" && computerSelection == "scissors") ||
+    (playerSelection == "paper" && computerSelection == "rock") ||
+    (playerSelection == "scissors" && computerSelection == "paper")
+  ) {
+    return "Player";
+  } else {
+    return "Computer";
+  }
+}
 
 getComputerChoice();
